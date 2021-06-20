@@ -1,1 +1,0 @@
-Copyright &copy; 2020-2021 ONIXLabs
