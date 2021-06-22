@@ -1,1 +1,1 @@
-Welcome to the onixlabs-corda-core wiki!
+The ONIXLabs Corda Core Library comprises several features for contract and workflow design, and I would like to think will one day become an essential, invaluable part of every Corda developer's toolkit. The [changelogs](https://github.com/onix-labs/onixlabs-corda-core/tree/release/docs) will provide better technical insight into what this library contains and the GitHub repository contains an example application demonstrating many of these features.
